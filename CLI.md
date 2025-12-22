@@ -1,0 +1,3 @@
+- `mkdir src`
+- `ni .gitignore` - create gitignore for JS
+- `ni index.ts` - Create index.ts
