@@ -115,3 +115,5 @@ Then run the compiled JS:
 npm start
 ```
 
+# Dependencies
+- https://github.com/rbren/rss-parser
